@@ -1,10 +1,10 @@
 # Python scripts for REAPER DAW
 
-- `export_samples.py` - Exports regions across multiple tracks to audio files
-- `nudge_left_selection.py` - Expands left side of a selection by small amount
-- `random_tempo.py` - Sets random project tempo between specified values
-- `set_time_signature.py` - Sets time signature for one measure from a user input
-- `solo_adjacent_track.py` - Sets exclusive solo to the next or previous track
+- `export_samples` - Exports regions across multiple tracks to audio files
+- `nudge_left_selection` - Expands left side of a selection by small amount
+- `random_tempo` - Sets random project tempo between specified values
+- `set_time_signature` - Sets time signature for one measure from a user input
+- `solo_adjacent_track` - Sets exclusive solo to the next or previous track
 
 ## Run a Script
 - Actions -> Show action list (?)
